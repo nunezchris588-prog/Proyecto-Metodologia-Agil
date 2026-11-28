@@ -1,12 +1,12 @@
 import pytest # pyright: ignore[reportMissingImports]
 from biblioteca import Biblioteca
 
-def text_agrgar_libro():
+def test_agrgar_libro():
     b = Biblioteca()
     b.agregar_libro("El Quijote", "Miguel de Cervantes")
     assert b.libros == [("El Quijote", "Miguel de Cervantes")]
 
-def text_prestar_libro_disponible():
+def test_prestar_libro_disponible():
     b = Biblioteca()
     b.agregar_libro("L1","Cien años de soledad")
     b.prestar("L1", "Juan")
